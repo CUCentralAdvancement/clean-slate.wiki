@@ -18,3 +18,4 @@ Resources:
 - Atlassian components: https://atlaskit.atlassian.com/packages/core/button
 - Chakra UI based on styled-system: https://chakra-ui.com/principles
 - Elastic Search UI - https://github.com/elastic/eui
+- Emulsify demo - https://www.emulsify.info/demo/
